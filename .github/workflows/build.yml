@@ -366,7 +366,7 @@ jobs:
             | 源码提交 | `${{ env.REL_COMMIT }}`（Qianzf/LEDE-JDCloud-BE6500） |
             | 软件包数 | `${{ env.REL_NPKG }}` |
             | 默认 SSID | `JDCwifi` / `JDCwifi-5G`（仅出厂默认，不覆盖已配置的） |
-            | 默认管理 | `192.168.1.1`，中文界面，Vantage 主题 |
+            | 默认管理 | `10.0.0.1`，中文界面，Vantage 主题 |
 
             **刷机**
             - 已是本固件：用 `*squashfs-sysupgrade.bin`（保留配置）
